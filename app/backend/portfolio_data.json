@@ -1,0 +1,117 @@
+{
+    "name": "Bipul Kumar",
+    "role": "Software Developer & Data Enthusiast",
+    "about": "I am a B.Tech IT student at Delhi Technological University with a CGPA of 9.47. I have experience in Full Stack Development, Data Science, and Robotics. I have interned at DRDO and led the Inferno DTU Mars Rover Team.",
+    "social": {
+        "github": "https://github.com/Bipul20000",
+        "linkedin": "https://www.linkedin.com/in/bipul-kumar-717597284/",
+        "email": "mailto:bipul.dtu@gmail.com",
+        "phone": "tel:+916370067724"
+    },
+    "education": [
+        {
+            "degree": "B. Tech, Information Technology",
+            "institution": "Delhi Technological University, New Delhi",
+            "duration": "2023-Present",
+            "score": "CGPA 9.47"
+        },
+        {
+            "degree": "CBSE (Class XII)",
+            "institution": "Heeralal Public School, New Delhi",
+            "duration": "2022",
+            "score": "Percentage 91.2%"
+        },
+        {
+            "degree": "CBSE (Class X)",
+            "institution": "Vyomayana Samastha Vidyalaya, Odisha",
+            "duration": "2020",
+            "score": "Percentage 97.2%"
+        }
+    ],
+    "experience": [
+        {
+            "role": "Research Intern",
+            "company": "Defence Research and Development Organisation (DRDO)",
+            "duration": "Jun 2024 - Jul 2024",
+            "description": "Conducted 15+ MATLAB simulations to optimize drone flight path. Analyzed drone communication protocols and anti-drone technologies."
+        },
+        {
+            "role": "Data Analyst Job Simulation",
+            "company": "Accenture",
+            "duration": "Aug 2025 - Sept 2025",
+            "description": "Advised a social media client by analyzing 7 datasets. Developed data-driven insights and recommendations."
+        }
+    ],
+    "projects": [
+        {
+            "name": "Automated Dataset Generator",
+            "tech": "Python, Streamlit, FastAPI, CLIP",
+            "description": "Developed a tool to automate dataset creation from PDF files using CLIP and OCR models.",
+            "githubUrl": "",
+            "liveUrl": ""
+        },
+        {
+            "name": "Autonomous Navigation & Visualization for Mars Rover",
+            "tech": "ROS, Python, React.js, Gazebo, YOLOv8",
+            "description": "Engineered a ROS-based autonomous navigation system. Developed a React.js dashboard for real-time data monitoring.",
+            "githubUrl": "",
+            "liveUrl": ""
+        },
+        {
+            "name": "IoT-Enabled Real-Time Analytics Dashboard",
+            "tech": "Python, Tableau, SQL, Arduino",
+            "description": "Built a system for real-time soil health monitoring and an automated Tableau dashboard for farmers.",
+            "githubUrl": "",
+            "liveUrl": ""
+        }
+    ],
+    "skills": {
+        "Languages": [
+            "C++",
+            "C",
+            "Python",
+            "JavaScript",
+            "SQL",
+            "HTML",
+            "CSS"
+        ],
+        "Frameworks": [
+            "Node.js",
+            "React.js",
+            "FastAPI"
+        ],
+        "Data Science": [
+            "Tableau",
+            "Pandas",
+            "NumPy",
+            "Scikit-learn",
+            "Matplotlib",
+            "Tensorflow"
+        ],
+        "Tools": [
+            "Git",
+            "GitHub"
+        ]
+    },
+    "leadership": [
+        {
+            "role": "Team Manager",
+            "organization": "Inferno DTU Mars Rover Team",
+            "duration": "Aug 2023 - Present",
+            "description": "Managed a team of 50 students. Secured 'Best Project Implementation' award at IRC 2024 & 2025."
+        },
+        {
+            "role": "Co-Head",
+            "organization": "Google Developer Student Club - DTU",
+            "duration": "Sep 2024 - Aug 2025",
+            "description": "Co-led a core team to grow a community of 100+ student developers."
+        }
+    ],
+    "achievements": [
+        "Solved 400+ DSA questions across Leetcode, Codechef and GFG.",
+        "Finalist, J.P. Morgan Code For Good 2025, Mumbai.",
+        "Winner in Project Implementation and Management Assessment Plan, IRC 2024 & 2025.",
+        "National Aerolympics 2019 - 1st Rank overall.",
+        "Won 20+ prizes in International maths and Science Olympiad."
+    ]
+}
